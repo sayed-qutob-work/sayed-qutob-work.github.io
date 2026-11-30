@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en" data-theme="inkypinky">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sayed Qutob, AI and full-stack developer</title>
+<meta name="description" content="AI and full-stack developer from Nablus, Palestine. I build local-first tools and measure what they do.">
+<meta property="og:title" content="Sayed Qutob, AI and full-stack developer">
+<meta property="og:description" content="I build local-first tools and measure what they do.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sayed-qutob-work.github.io/">
+<meta property="og:image" content="https://sayed-qutob-work.github.io/media/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sayed Qutob's site: a terminal-style desktop with a fastfetch summary">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sayed-qutob-work.github.io/">
+<meta name="theme-color" content="#0a0a0f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/cousine-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#ws1">Skip to content</a>
+
+<header class="bar">
+  <nav aria-label="Workspaces">
+    <ul>
+      <li><a href="#ws1" aria-current="page"><span class="k">1</span> ~</a></li>
+      <li><a href="#ws2"><span class="k">2</span> projects</a></li>
+      <li><a href="#ws3"><span class="k">3</span> research</a></li>
+      <li><a href="#ws4"><span class="k">4</span> history</a></li>
+    </ul>
+  </nav>
+  <p class="status"><span class="n otw">open to work</span><a href="#contact">contact</a><span class="clock">Nablus <time id="clock">--:--</time></span></p>
+</header>
+
+<main>
+<!-- 1: home -->
+<section class="ws" id="ws1" aria-label="Workspace 1: home">
+  <div class="col wide">
+    <section class="tile" id="hero" aria-labelledby="name">
+      <p class="cmd" aria-hidden="true"><span class="d">$</span> <span class="typed">fastfetch</span></p>
+      <div class="ff">
+        <!-- block letters SQ, one square per half-block on a 16x12 grid -->
+        <svg class="logo" viewBox="0 0 16 12" width="176" height="132" aria-hidden="true">
+          <defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" style="stop-color:var(--g1)"/><stop offset="1" style="stop-color:var(--g2)"/></linearGradient></defs>
+          <path fill="url(#g)" d="M0 0h7v1h-7zM9 0h6v1h-6zM0 1h7v1h-7zM9 1h6v1h-6zM0 2h2v1h-2zM8 2h2v1h-2zM14 2h2v1h-2zM0 3h2v1h-2zM8 3h2v1h-2zM14 3h2v1h-2zM0 4h7v1h-7zM8 4h2v1h-2zM14 4h2v1h-2zM0 5h7v1h-7zM8 5h2v1h-2zM14 5h2v1h-2zM5 6h2v1h-2zM8 6h2v1h-2zM14 6h2v1h-2zM5 7h2v1h-2zM8 7h2v1h-2zM11 7h2v1h-2zM14 7h2v1h-2zM0 8h7v1h-7zM9 8h6v1h-6zM0 9h7v1h-7zM9 9h6v1h-6zM12 10h2v1h-2z"/>
+        </svg>
+        <div>
+          <h1 id="name">Sayed Qutob</h1>
+          <p class="rule" aria-hidden="true">-----------</p>
+          <p class="tag">I build local-first tools and measure what they do.</p>
+          <dl class="kv">
+            <dt>Role</dt><dd>AI and full-stack developer</dd>
+            <dt>Location</dt><dd>Nablus, Palestine</dd>
+            <dt>Degree</dt><dd>B.Sc. Computer Engineering, 2026</dd>
+            <dt>Focus</dt><dd>local AI models, LLM evaluation, web apps</dd>
+            <dt>Stack</dt><dd>Python, React, TypeScript, Node.js, Firebase</dd>
+            <dt>OS</dt><dd>Omarchy (Arch Linux) on Hyprland</dd>
+            <dt>Languages</dt><dd>Arabic (native), English (C1)</dd>
+            <dt>Uptime</dt><dd>coding since <span class="n">2021</span></dd>
+            <dt>Status</dt><dd><span class="n">open to work</span>, available now</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="swatches" aria-hidden="true"><span style="background:var(--line)"></span><span style="background:var(--pink)"></span><span style="background:var(--g1)"></span><span style="background:var(--accent)"></span><span style="background:var(--value)"></span><span style="background:var(--dim)"></span><span style="background:var(--fg)"></span><span style="background:var(--bright)"></span></div>
+    </section>
+
+    <section class="tile prompt" aria-labelledby="h-prompt">
+      <h2 class="cmd" id="h-prompt"><span aria-hidden="true"><span class="d">$</span> </span>try a command</h2>
+      <p class="out" id="out" aria-live="polite">Type help, or click a command. Keys 1 to 4 switch workspaces, 0 shows them all, / finds anything.</p>
+      <form class="line" id="prompt">
+        <label for="cmd">$</label>
+        <input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">
+      </form>
+      <div class="chips">
+        <button type="button">help</button><button type="button">ls</button><button type="button">cd projects</button><button type="button">cat kokoro-read-aloud</button><button type="button">find</button><button type="button">contact</button><button type="button">theme</button>
+      </div>
+    </section>
+  </div>
+
+  <div class="col">
+    <section class="tile md" id="about" aria-labelledby="h-about">
+      <h2 class="cmd"><span aria-hidden="true"><span class="d">$</span> cat about.md</span><span class="sr" id="h-about">About</span></h2>
+      <p>I'm Sayed, a computer engineer from Nablus, Palestine. I build software that runs on your own machine, and I measure it, because I don't trust a speed-up I haven't timed.</p>
+      <p>I'm looking for a junior AI engineer or full-stack role, remote or on site in Nablus or Ramallah.</p>
+    </section>
+
+    <section class="tile ls" id="where" aria-labelledby="h-where">
+      <h2 class="cmd"><span aria-hidden="true"><span class="d">$</span> ls ~</span><span class="sr" id="h-where">Where to go</span></h2>
+      <ul>
+        <li><a href="#ws2">projects/</a><span>Kokoro Read-Aloud, a client site and 8 more</span></li>
+        <li><a href="#ws3">research/</a><span>an LLM simulation benchmark, and cluezip</span></li>
+        <li><a href="#ws4">history/</a><span>security internship, freelance work, degree, skills</span></li>
+        <li><a href="#contact">contact</a><span>email, LinkedIn and a one-page CV</span></li>
+      </ul>
+    </section>
+  </div>
+</section>
+
+<!-- 2: projects. The list opens one window at a time -->
+<section class="ws" id="ws2" aria-label="Workspace 2: projects">
+  <div class="col">
+    <section class="tile" id="list" aria-labelledby="h-list">
+      <h2 class="cmd"><span aria-hidden="true"><span class="d">$</span> ls -l ~/projects</span><span class="sr" id="h-list">Projects</span></h2>
+      <ul class="projects">
+        <li><a href="#al-salam"><span class="nm">al-salam-woodwork/</span><span class="ds">client catalog in Arabic and English</span></a></li>
+        <li><a href="#chess-overlay"><span class="nm">chess-overlay/</span><span class="ds">Chess.com floating over your videos</span></a></li>
+        <li><a href="#chocomatic"><span class="nm">chocomatic/</span><span class="ds">chocolate tempering, Arduino, ESP32</span></a></li>
+        <li><a href="#cluezip"><span class="nm">cluezip/</span><span class="ds">research: hash-only text compression</span></a></li>
+        <li><a href="#kokoro"><span class="nm">kokoro-read-aloud/</span><span class="ds">any text, read aloud, fully local</span></a></li>
+        <li><a href="#lifegraph"><span class="nm">lifegraph/</span><span class="ds">local knowledge graph for AI chats</span></a></li>
+        <li><a href="#mindquest"><span class="nm">mindquest/</span><span class="ds">e-learning platform, team of two</span></a></li>
+        <li><a href="#mirofish"><span class="nm">mirofish-benchmark/</span><span class="ds">research: scoring LLM simulations</span></a></li>
+        <li><a href="#phone-scroll"><span class="nm">phone-scroll/</span><span class="ds">your phone as a smooth scroll wheel</span></a></li>
+        <li><a href="#winsnap"><span class="nm">winsnap/</span><span class="ds">move a Windows setup to a new PC</span></a></li>
+      </ul>
+      <p class="dim hint">Open one to see it. Open source: word timestamps for the Paradee TTS model (<a href="https://github.com/sahilmahendrakar/paradee/pull/8">PR #8</a>, merged).</p>
+    </section>
+  </div>
+
+  <div class="col wins">
+    <section class="tile md win" id="kokoro" data-keywords="text-to-speech tts voice accessibility offline python" aria-labelledby="h-kokoro">
+      <p class="cmd" aria-hidden="true"><span class="d">$</span> cat kokoro-read-aloud.md</p>
+      <h2 id="h-kokoro">Kokoro Read-Aloud</h2>
+      <p>Select text in any app, press a hotkey, and a neural voice on your own machine reads it aloud. Your text never leaves it.</p>
+      <ul>
+        <li><span class="n">30 ms</span> to first audio and <span class="n">50 to 70&times;</span> real time on an i5-12400F, no GPU</li>
+        <li><span class="n">8.5 MB</span> default model, <span class="n">0.2 GB</span> download; a GPU build with 28 voices</li>
+        <li>Windows 11, Fedora and Omarchy; on the Omarchy plugin marketplace</li>
+        <li>I attacked my own local server from web pages, then fixed it: <span class="n">30</span> server tests</li>
+      </ul>
+      <figure>
+        <video controls preload="none" playsinline width="1100" height="852" poster="media/kokoro-demo-poster.webp" aria-describedby="kokoro-cap">
+          <source src="media/kokoro-demo.mp4" type="video/mp4">
+        </video>
+        <figcaption id="kokoro-cap">Demo, no sound: after Ctrl+Alt+R a caption strip underlines each sentence as it is read.</figcaption>
+      </figure>
+      <p class="links"><a href="https://github.com/sayed-qutob-work/kokoro-read-aloud">source</a><a href="https://omarchyplugins.com/plugin.html?id=io.github.sayed-qutob-work.kokoro-read-aloud">marketplace page</a></p>
+    </section>
+
+    <section class="tile md win" id="al-salam" data-keywords="client website react firebase arabic rtl freelance" aria-labelledby="h-alsalam">
+      <p class="cmd" aria-hidden="true"><span class="d">$</span> cat al-salam-woodwork.md</p>
+      <h2 id="h-alsalam">Al-Salam Woodwork</h2>
+      <p>A furniture catalog for a woodwork shop in Nablus, in Arabic (right to left) and English, with an admin panel the staff use themselves. Freelance, March to May 2026.</p>
+      <ul>
+        <li>React, Tailwind CSS, Firebase (Firestore, Hosting, Cloud Functions)</li>
+        <li>image pipeline: a Cloud Function with Sharp makes <span class="n">4</span> sizes in WebP and JPEG</li>
+        <li>what I got wrong: my first design was elegant and luxurious; the owners wanted simple and bold, like a workshop. I asked for a reference, rebuilt it, and they were very satisfied.</li>
+      </ul>
+      <p class="links"><a href="https://salam-woodwork.web.app">live site</a></p>
+    </section>
+
+    <section class="tile md win" id="chess-overlay" data-keywords="chess omarchy hyprland widget qml lua" aria-labelledby="h-chess">
+      <p class="cmd" aria-hidden="true"><span class="d">$</span> cat chess-overlay.md</p>
+      <h2 id="h-chess">Chess overlay</h2>
+      <p>An Omarchy bar widget that floats Chess.com over whatever you're watching: the board and both clocks, see-through, pinned in a corner.</p>
+      <ul>
+        <li>it never touches the page: Chess.com's own site runs in a Chromium app window, which the widget only sizes, places and fades</li>
+        <li>QML panel, Lua window rules, Bash</li>
+      </ul>
+      <p class="links"><a href="https://github.com/sayed-qutob-work/chess-overlay">source</a></p>
+    </section>
+
+    <section class="tile md win" id="chocomatic" data-keywords="hardware embedded arduino esp32 iot mobile app" aria-labelledby="h-choco">
+      <p class="cmd" aria-hidden="true"><span class="d">$</span> cat chocomatic.md</p>
+      <h2 id="h-choco">Chocomatic</h2>
+      <p>Hardware graduation project, team of two: a chocolate production line run by Arduino and ESP32 controllers, with tempering control and live sensor readings.</p>
+      <ul>
+        <li>a phone app connects to the machine over the ESP32's Wi-Fi to show temperatures and change settings</li>
+      </ul>
+      <p class="links"><a href="https://github.com/sayedpalestine7/Tempering-Machine-App">app source</a></p>
+    </section>
+
+    <section class="tile md win" id="lifegraph" data-keywords="knowledge graph llm mcp ollama sqlite" aria-labelledby="h-lifegraph">
+      <p class="cmd" aria-hidden="true"><span class="d">$</span> cat lifegraph.md</p>
+      <h2 id="h-lifegraph">LifeGraph</h2>
+      <p>A local personal knowledge graph: plain-English facts become a typed graph you can paste into any AI chat as context.</p>
+      <ul>
+        <li>Ollama, SQLite, Flask and an MCP server; <span class="n">550+</span> tests</li>
+        <li>paused after a measured experiment; the write-up has the numbers</li>
+      </ul>
+      <p class="links"><a href="https://github.com/sayed-qutob-work/LifeGraph">source and write-up</a></p>
+    </section>
+
+    <section class="tile md win" id="mindquest" data-keywords="education e-learning react node mobile react native" aria-labelledby="h-mindquest">
+      <p class="cmd" aria-hidden="true"><span class="d">$</span> cat mindquest.md</p>
+      <h2 id="h-mindquest">MindQuest</h2>
+      <p>Graduation project, team of two: a learning platform that makes university topics visual. Teachers build step-by-step algorithm animations in an Animation Studio and attach them to lessons.</p>
+      <ul>
+        <li>my part: the idea, the backend setup, and almost all of the interfaces, including the course builder, profiles and the Animation Studio</li>
+        <li>a React Native (Expo) app for students: courses, lessons, chat with teachers</li>
+        <li>React, Node.js, Express, MongoDB, MySQL, Socket.IO</li>
+      </ul>
+      <p class="links"><a href="https://github.com/sayedpalestine7/MindQuest">source</a></p>
+    </section>
+
+    <section class="tile md win" id="phone-scroll" data-keywords="phone touch scroll wayland smooth" aria-labelledby="h-phone">
+      <p class="cmd" aria-hidden="true"><span class="d">$</span> cat phone-scroll.md</p>
+      <h2 id="h-phone">Phone scroll</h2>
+      <p>Your phone as a smooth scroll wheel for a Linux PC, over USB or Wi-Fi.</p>
+      <ul>
+        <li>the phone page is a real native scroller; the PC replays its position, resampled with Chromium's rules, so a fling feels like the phone</li>
+        <li><span class="n">17 ms</span> from the touchscreen to the PC and <span class="n">9 ms</span> on to the compositor (medians, USB)</li>
+        <li>two-finger swipes and pinches send keys; auto-scroll</li>
+        <li>Python standard library, JavaScript, Wayland virtual pointer</li>
+      </ul>
+      <p class="links"><a href="https://github.com/sayed-qutob-work/phone-scroll">source</a></p>
+    </section>
+
+    <section class="tile md win" id="winsnap" data-keywords="windows migration backup pyqt" aria-labelledby="h-winsnap">
+      <p class="cmd" aria-hidden="true"><span class="d">$</span> cat winsnap.md</p>
+      <h2 id="h-winsnap">WinSnap</h2>
+      <p>Moves your Windows setup to a new PC: theme, wallpaper, fonts, taskbar pins, apps via winget, mouse and keyboard settings.</p>
+      <ul>
+        <li>a CLI and a PyQt6 app, with dry-run and verify-after-restore</li>
+      </ul>
+      <p class="links"><a href="https://github.com/sayed-qutob-work/winsnap">source</a></p>
+    </section>
+  </div>
+</section>
+
+<!-- 3: research -->
+<section class="ws" id="ws3" aria-label="Workspace 3: research">
+  <div class="col wide">
+    <section class="tile md" id="mirofish" data-keywords="llm agents benchmark simulation research paper" aria-labelledby="h-mirofish">
+      <p class="cmd" aria-hidden="true"><span class="d">$</span> cat research/mirofish-benchmark.md</p>
+      <h2 id="h-mirofish">MiroFish Benchmark</h2>
+      <p>"From Single Models to Synthetic Societies: A Benchmark Framework for Multi-Agent Social Simulation in National Cyber Crisis Forecasting. A Case Study of MiroFish."</p>
+      <dl class="kv">
+        <dt>status</dt><dd>Presented at PCSAI 2026; passed the first selection round, final decision pending.</dd>
+        <dt>role</dt><dd>lead author, with Gaith Salameh and Dr. Oula Mardawi</dd>
+      </dl>
+      <p class="gap">A framework that scores what LLM-based multi-agent simulations predict about public reaction to a cyber crisis. The system under test is MiroFish, a third-party open-source engine; full MiroFish runs are future work.</p>
+      <p class="links"><a href="https://github.com/sayed-qutob-work/mirofish-benchmark">code, work in progress</a></p>
+    </section>
+    <section class="tile" id="method" aria-labelledby="h-method">
+      <h2 class="cmd"><span aria-hidden="true"><span class="d">$</span> cat research/method.txt</span><span class="sr" id="h-method">Method</span></h2>
+      <dl class="kv">
+        <dt>scenario</dt><dd>the Jaguar Land Rover ransomware attack, 2025</dd>
+        <dt>claims</dt><dd><span class="n">41</span> pre-registered yes/no claims across <span class="n">5</span> evaluation dimensions</dd>
+        <dt>truth</dt><dd>GDELT media data, Reddit archives, stakeholder statements</dd>
+        <dt>baseline</dt><dd>one local model (Ollama, Qwen2.5 7B) released before the scenario, so scores measure forecasting, not recall</dd>
+        <dt>leakage</dt><dd>a probe for training-data leakage, and a two-scenario design built around it</dd>
+        <dt>scoring</dt><dd>about <span class="n">2,500</span> lines of Python</dd>
+      </dl>
+    </section>
+  </div>
+  <div class="col">
+    <section class="tile md" id="cluezip" data-keywords="compression llm hash research language model" aria-labelledby="h-cluezip">
+      <p class="cmd" aria-hidden="true"><span class="d">$</span> cat research/cluezip.md</p>
+      <h2 id="h-cluezip">cluezip</h2>
+      <p>Send a clue, not the word. A lossless text compressor whose sender has no language model: for each word it sends a few bits of the word's hash, and the receiver's small language model picks the word that fits, like solving a crossword. A return channel settles its doubts.</p>
+      <table>
+        <thead><tr><th scope="col">bytes</th><th scope="col">alice29</th><th scope="col">book1</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">PPMd, best classic</th><td>38,627</td><td>209,456</td></tr>
+          <tr><th scope="row">cluezip sender</th><td class="n">29,578</td><td class="n">177,027</td></tr>
+          <tr><th scope="row">model at both ends</th><td>17,568</td><td>125,285</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li>byte-exact on two whole books; with no model at all, the sender sends <span class="n">23.4%</span> and <span class="n">15.5%</span> less than PPMd</li>
+        <li>the price: the receiver sends back <span class="n">3.7 to 4.5&times;</span> as many bits as it gets</li>
+        <li>a <span class="n">2.7&times;</span> larger receiver cut the sender's bits by only <span class="n">1.9%</span></li>
+      </ul>
+      <p class="dim">A four-day research sprint, single runs; a follow-up to <a href="https://arxiv.org/abs/2611.09848">Samoilenko (2026)</a>, who tested the idea on short messages.</p>
+      <p class="links"><a href="https://github.com/sayed-qutob-work/cluezip">code and report</a></p>
+    </section>
+  </div>
+</section>
+
+<!-- 4: history -->
+<section class="ws" id="ws4" aria-label="Workspace 4: history">
+  <div class="col wide">
+    <section class="tile" id="history" aria-labelledby="h-history">
+      <h2 class="cmd"><span aria-hidden="true"><span class="d">$</span> git log --graph</span><span class="sr" id="h-history">Experience and education</span></h2>
+      <ol class="log">
+        <li>
+          <span class="when">2026-08 .. 2026-09</span>
+          <h3>Cybersecurity intern (IAESTE exchange), First City Providential College, Philippines</h3>
+          <ul>
+            <li>VLAN access control lists across most of the campus's <span class="n">19</span> network segments</li>
+            <li>authorized assessment of an internal PHP / MySQL web app: <span class="n">10</span> findings (2 high, 5 medium, 3 low), reported with fixes</li>
+            <li>website redesign proposal in Next.js and TypeScript: mobile Lighthouse Performance <span class="n">54 to 99</span>, Accessibility <span class="n">69 to 100</span>. <a href="https://fcpc-redesign-proposal.vercel.app/">Live preview</a></li>
+            <li>evaluated an AI assistant platform; recommended lower-risk options such as self-hosted LibreChat</li>
+            <li>the college's Certificate of Recognition</li>
+          </ul>
+        </li>
+        <li>
+          <span class="when">2026-03 .. 2026-05</span>
+          <h3>Freelance full-stack developer, Al-Salam Woodwork</h3>
+          <ul><li>catalog and admin panel, live at <a href="https://salam-woodwork.web.app">salam-woodwork.web.app</a> (<a href="#al-salam">details</a>)</li></ul>
+        </li>
+        <li>
+          <span class="when">2021 .. 2026</span>
+          <h3>B.Sc. Computer Engineering, An-Najah National University, Nablus</h3>
+          <ul><li>five years, taught in English, full tuition scholarship every semester</li></ul>
+        </li>
+      </ol>
+    </section>
+  </div>
+  <div class="col">
+    <section class="tile" id="skills" aria-labelledby="h-skills">
+      <h2 class="cmd"><span aria-hidden="true"><span class="d">$</span> cat skills.txt</span><span class="sr" id="h-skills">Skills</span></h2>
+      <dl class="kv">
+        <dt>AI</dt><dd>LLM evaluation, local models (Ollama, Kokoro-82M, Paradee-8M), classic ML</dd>
+        <dt>code</dt><dd>Python, JavaScript, TypeScript, Java, C, C++, SQL</dd>
+        <dt>web</dt><dd>React, Next.js, React Native, Tailwind CSS, Node.js, Express, Flask, Firebase, MySQL, MongoDB</dd>
+        <dt>security</dt><dd>web app testing, white-box code review, VLAN segmentation, Burp Suite, Wireshark, Nmap</dd>
+        <dt>tools</dt><dd>Git, Docker Compose, Linux every day, Arduino, ESP32, Claude Code</dd>
+      </dl>
+    </section>
+    <section class="tile md" id="certs" aria-labelledby="h-certs">
+      <h2 class="cmd"><span aria-hidden="true"><span class="d">$</span> cat certs.txt</span><span class="sr" id="h-certs">Certifications</span></h2>
+      <ul>
+        <li>Machine Learning Nanodegree, Udacity (with Google and Palestinian Launchpad)</li>
+        <li>Cybersecurity Certificate, ThinkDeep Academy</li>
+        <li>Professional Writing Certificate, An-Najah LRC and U.S. Embassy Jerusalem</li>
+      </ul>
+    </section>
+    <section class="tile md" id="now" aria-labelledby="h-now">
+      <h2 class="cmd"><span aria-hidden="true"><span class="d">$</span> cat now.md</span><span class="sr" id="h-now">Now</span></h2>
+      <ul>
+        <li>learning AI from the ground up: micrograd, makemore, then a GPT</li>
+        <li>LeetCode for interviews</li>
+      </ul>
+    </section>
+  </div>
+</section>
+
+<!-- contact: floats over any workspace as a scratchpad when JS runs -->
+<section class="tile" id="contact" aria-labelledby="h-contact">
+  <h2 class="cmd"><span aria-hidden="true"><span class="d">$</span> ping sayed</span><span class="sr" id="h-contact">Contact</span></h2>
+  <p class="dim">PING sayed (Nablus, Palestine)</p>
+  <dl class="kv">
+    <dt>email</dt><dd><a href="mailto:sayed.qutob.work@gmail.com">sayed.qutob.work@gmail.com</a></dd>
+    <dt>github</dt><dd><a href="https://github.com/sayed-qutob-work">github.com/sayed-qutob-work</a></dd>
+    <dt>linkedin</dt><dd><a href="https://www.linkedin.com/in/sayed-qutob/">linkedin.com/in/sayed-qutob</a></dd>
+    <dt>cv</dt><dd><a href="cv/">web page</a> or <a href="media/sayed-qutob-cv.pdf" download>PDF</a> <span class="dim">(one page)</span></dd>
+  </dl>
+  <p class="dim gap">--- open to remote roles, or on site in Nablus and Ramallah ---</p>
+</section>
+</main>
+
+<footer>
+  <p>Built by hand in HTML, CSS and a little JavaScript. Lighthouse, mobile: <span class="n">100 100 100 100</span>, <span class="n">138 KB</span>. <a href="https://github.com/sayed-qutob-work/sayed-qutob-work.github.io">Source</a>.</p>
+</footer>
+<!-- not deferred: it switches the page into workspace mode before the first paint; without it the page is one long scroll -->
+<script src="main.js"></script>
+</body>
+</html>
