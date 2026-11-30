@@ -88,6 +88,7 @@ if (typeof document === 'object') {
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
   const root = document.documentElement;
+  window.wmReady = true;
   root.classList.add('wm');
 
   // the visitor's theme, kept between visits (storage can be off in private windows)
@@ -106,10 +107,7 @@ if (typeof document === 'object') {
   spaces.forEach(s => { s.tabIndex = -1; });
   $$('.tile').forEach(t => { t.tabIndex = -1; });
 
-  // bar: overview after the workspaces, find before contact
-  $('.bar nav ul').append(el('li', { className: 'ov' }, el('a', { href: '#overview' }, el('span', { className: 'k', textContent: '0' }), ' overview')));
-  const findBtn = el('button', { type: 'button', className: 'find' }, 'find', el('kbd', { textContent: '/' }));
-  $('.status a[href="#contact"]').before(findBtn);
+  const findBtn = $('.bar .find');
   const tabs = $$('.bar nav a');
 
   // the scratchpad: contact moves into a modal dialog (Esc, backdrop click and focus return come built in)
@@ -173,6 +171,7 @@ if (typeof document === 'object') {
 
   addEventListener('hashchange', () => show(location.hash.slice(1), true));
   show(location.hash.slice(1), false);
+  root.classList.add('ready');
 
   // overview: a workspace is a big button
   spaces.forEach(s => {

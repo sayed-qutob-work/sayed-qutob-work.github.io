@@ -28,6 +28,9 @@
 
 * { box-sizing:border-box; }
 [hidden] { display:none !important; }
+html:not(.wm) .js-only { display:none !important; }
+/* before main.js has run: workspace 1 only, and contact waits for its dialog */
+.wm:not(.ready) .ws:not(#ws1), .wm main > #contact { display:none; }
 html { background:var(--desk); color:var(--fg); font:15px/1.6 "Cousine","Liberation Mono",monospace;
   scroll-padding-top:56px; color-scheme:dark; }
 @media (prefers-reduced-motion:no-preference) { html:not(.wm) { scroll-behavior:smooth; } }
